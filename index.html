@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Питерија - Домаће пите и мантије у Нишу. Традиционалне српске пите, бурек и мантије од 2015. године.">
+    <title>Питерија | Домаће пите - Ниш</title>
+    <link rel="icon" type="image/jpeg" href="img/piterija-logo.jpg">
+    <link rel="apple-touch-icon" href="img/piterija-logo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <img src="img/piterija-logo.jpg" alt="Питерија лого" class="logo-img">
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">О нама</a></li>
+                    <li><a href="#specialties" class="nav-link">Специјалитети</a></li>
+                    <li><a href="#gallery" class="nav-link">Галерија</a></li>
+                    <li><a href="#location" class="nav-link">Локација</a></li>
+                    <li><a href="#contact" class="nav-link">Контакт</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="img/piterija-mantije01.jpeg" alt="Мантије" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-established">Осн. 2015, Ниш, Србија</p>
+            <h1 class="hero-title">Питерија</h1>
+            <p class="hero-subtitle">Домаће пите</p>
+            <p class="hero-tagline">Добро знате где су најбоље мантије у граду.<br>Чекамо вас на доручку.</p>
+            <div class="hero-cta">
+                <a href="https://wolt.com/sr/srb/nis/venue/piterija" class="btn btn-primary" target="_blank" rel="noopener">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    Наручи на Wolt-у
+                </a>
+                <a href="#location" class="btn btn-secondary">Посетите нас</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Откријте више</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-label">Наша прича</span>
+                    <h2 class="section-title">Традиција која се осећа у сваком залогају</h2>
+                    <p class="about-text">
+                        Од 2015. године, Питерија негује традицију прављења домаћих пита по старим рецептима наших бака. 
+                        Свака наша пита је ручно прављена са љубављу, од најквалитетнијих намирница.
+                    </p>
+                    <p class="about-text">
+                        Наше мантије и бурек са јунећим месом и сиром постали су заштитни знак квалитета у Нишу. 
+                        За оне који траже посне опције, нудимо изврсне пите са купусом, јабукама и печуркама.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                            </div>
+                            <span>Домаћи рецепти</span>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <span>Свеже намирнице</span>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                            </div>
+                            <span>Свакодневна производња</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="img/piterija-inside-ambient.jpg" alt="Ентеријер Питерије" loading="lazy">
+                    <div class="about-image-accent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section class="specialties" id="specialties">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Наша понуда</span>
+                <h2 class="section-title">Специјалитети куће</h2>
+                <p class="section-desc">Традиционалне мантије и бурек са јунећим месом и сиром, и посне пите са купусом, јабукама и печуркама.</p>
+            </div>
+            <div class="specialties-grid">
+                <article class="specialty-card specialty-featured">
+                    <div class="specialty-image">
+                        <img src="img/piterija-mantije-clouseup2.jpg" alt="Мантије" loading="lazy">
+                    </div>
+                    <div class="specialty-content">
+                        <h3 class="specialty-title">Мантије</h3>
+                        <p class="specialty-desc">Наш најпознатији специјалитет — традиционалне нишке мантије са јунећим месом. Свакодневно свеже из пећи, онако како их је правила бака.</p>
+                        <span class="specialty-tag">Најтраженије</span>
+                    </div>
+                </article>
+                <article class="specialty-card">
+                    <div class="specialty-image">
+                        <img src="img/piterija-pita-closeup.jpg" alt="Бурек" loading="lazy">
+                    </div>
+                    <div class="specialty-content">
+                        <h3 class="specialty-title">Бурек</h3>
+                        <p class="specialty-desc">Класичан бурек са месом или сиром — танке коре, богато филован.</p>
+                    </div>
+                </article>
+                <article class="specialty-card">
+                    <div class="specialty-image">
+                        <img src="img/piterija-pita-sa-pecurkama.avif" alt="Пита са печуркама" loading="lazy">
+                    </div>
+                    <div class="specialty-content">
+                        <h3 class="specialty-title">Пита са печуркама</h3>
+                        <p class="specialty-desc">Посна пита са свежим печуркама — савршен избор за љубитеље благих укуса.</p>
+                    </div>
+                </article>
+                <article class="specialty-card">
+                    <div class="specialty-image">
+                        <img src="img/piterija-pita-sa-spanacem-close-up.jpeg" alt="Пита са спанаћем" loading="lazy">
+                    </div>
+                    <div class="specialty-content">
+                        <h3 class="specialty-title">Посне пите</h3>
+                        <p class="specialty-desc">Пите са купусом, јабукама и спанаћем — традиционални рецепти за посне дане.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Banner -->
+    <section class="services">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-item">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"/><path d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17H4"/></svg>
+                    </div>
+                    <span>Достава</span>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+                    </div>
+                    <span>Понеси</span>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                    </div>
+                    <span>Једите у локалу</span>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                    </div>
+                    <span>Седење у локалу</span>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+                    </div>
+                    <span>Преузимање</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Погледајте</span>
+                <h2 class="section-title">Галерија</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="img/piterija-mantije.avif" alt="Мантије из пећи" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="img/piterija-pita-oven.jpg" alt="Пита у пећи" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="img/piterija-inside2.jpg" alt="Ентеријер" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="img/piterija-pita-macro.jpg" alt="Пита изблиза" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="img/piterija-inside-ambient2.jpg" alt="Амбијент" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="img/piterija-pies2.jpg" alt="Пите" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="img/piterija-mantije2.jpg" alt="Мантије" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="img/piterija-outside-day.jpg" alt="Питерија споља" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="img/piterija-pita1.jpg" alt="Пита" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="img/piterija-inside.jpg" alt="Ентеријер" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="img/piterija-mantije-clouseup2.jpg" alt="Мантије изблиза" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="img/piterija-outside2.jpg" alt="Питерија" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Hours Section -->
+    <section class="location" id="location">
+        <div class="location-image">
+            <img src="img/piterija-location-night.jpeg" alt="Питерија ноћу" loading="lazy">
+            <div class="location-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="location-grid">
+                <div class="location-info">
+                    <span class="section-label">Где се налазимо</span>
+                    <h2 class="section-title">Посетите нас</h2>
+                    <address class="location-address">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span>Војводе Танкосића 42, Ниш</span>
+                    </address>
+                    <a href="https://maps.app.goo.gl/qkmAbnWrtL5W4f747" class="btn btn-outline" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        Отвори у Google Maps
+                    </a>
+                </div>
+                <div class="hours-info">
+                    <h3 class="hours-title">Радно време</h3>
+                    <ul class="hours-list">
+                        <li>
+                            <span class="day">Недеља</span>
+                            <span class="time">08:00 — 15:00</span>
+                        </li>
+                        <li>
+                            <span class="day">Понедељак — Петак</span>
+                            <span class="time">07:00 — 21:30</span>
+                        </li>
+                        <li>
+                            <span class="day">Субота</span>
+                            <span class="time">08:00 — 15:00</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Гладни сте?</h2>
+                <p class="cta-text">Наручите наше специјалитете на Wolt-у или нас посетите на Танкосићевој.</p>
+                <div class="cta-buttons">
+                    <a href="https://wolt.com/sr/srb/nis/venue/piterija" class="btn btn-primary btn-lg" target="_blank" rel="noopener">
+                        Наручи на Wolt-у
+                    </a>
+                    <a href="tel:0637003151" class="btn btn-secondary btn-lg">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                        Позовите нас
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-label">Контакт</span>
+                    <h2 class="section-title">Јавите нам се</h2>
+                    <div class="contact-details">
+                        <a href="tel:0637003151" class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Телефон</span>
+                                <span class="contact-value">063 700 3151</span>
+                            </div>
+                        </a>
+                        <a href="mailto:gagi_978@yahoo.com" class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Е-пошта</span>
+                                <span class="contact-value">gagi_978@yahoo.com</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="social-info">
+                    <h3 class="social-title">Пратите нас</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/piterija" class="social-link" target="_blank" rel="noopener" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/p/Piterija-100028099254883/" class="social-link" target="_blank" rel="noopener" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="https://wolt.com/sr/srb/nis/venue/piterija" class="social-link social-link-wolt" target="_blank" rel="noopener" aria-label="Wolt">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 14.957l-1.724 1.724a.6.6 0 01-.849 0l-3.107-3.107a.6.6 0 010-.849l1.724-1.724a.6.6 0 01.849 0l3.107 3.107a.6.6 0 010 .849zm-2.87-5.933l-1.724 1.724a.6.6 0 01-.849 0L9.344 7.641a.6.6 0 010-.849l1.724-1.724a.6.6 0 01.849 0l3.107 3.107a.6.6 0 010 .849zM6.106 9.043l1.724-1.724a.6.6 0 01.849 0l3.107 3.107a.6.6 0 010 .849l-1.724 1.724a.6.6 0 01-.849 0L6.106 9.892a.6.6 0 010-.849zm2.87 5.933l1.724-1.724a.6.6 0 01.849 0l3.107 3.107a.6.6 0 010 .849l-1.724 1.724a.6.6 0 01-.849 0l-3.107-3.107a.6.6 0 010-.849z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">Питерија</span>
+                    <span class="footer-tagline">Домаће пите</span>
+                </div>
+                <p class="footer-copy">© 2015—2025 Питерија. Сва права задржана.</p>
+                <p class="footer-made-by">Направио <a href="https://amplifybusiness.pro" target="_blank" rel="noopener">amplifybusiness.pro</a><br>Instagram: <a href="https://instagram.com/pojacajbiznis" target="_blank" rel="noopener">instagram.com/pojacajbiznis</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile navigation toggle
+        const navToggle = document.getElementById('nav-toggle');
+        const nav = document.getElementById('nav');
+        
+        navToggle.addEventListener('click', () => {
+            nav.classList.toggle('nav-open');
+            navToggle.classList.toggle('active');
+            document.body.classList.toggle('nav-open');
+        });
+
+        // Close nav when clicking a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                nav.classList.remove('nav-open');
+                navToggle.classList.remove('active');
+                document.body.classList.remove('nav-open');
+            });
+        });
+
+        // Header scroll effect
+        const header = document.querySelector('.header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.classList.add('header-scrolled');
+            } else {
+                header.classList.remove('header-scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
+
